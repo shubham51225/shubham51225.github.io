@@ -88,3 +88,43 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
 footer a { color: var(--muted); }
 footer a:hover { color: var(--link); }
 @media (prefers-reduced-motion: reduce) { .sky-slot canvas, .sky-still { transition: none; } }
+
+/* Email copy button */
+
+.email-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.copy-email {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.copy-email:hover {
+  color: var(--link);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .copy-email {
+    opacity: 0;
+  }
+
+  .email-group:hover .copy-email,
+  .email-group:focus-within .copy-email {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy-email {
+    transition: none;
+  }
+}
