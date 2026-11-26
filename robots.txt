@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shubhams512.github.io/sitemap.xml
